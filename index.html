@@ -1,13 +1,18 @@
 <!DOCTYPE html>
-   <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-   <title>License Manager</title>
-   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📋</text></svg>">
-   <style>html,body,iframe{margin:0;padding:0;border:0;width:100%;height:100%;overflow:hidden}</style>
-   </head><body>
-      <iframe id="app" allow="clipboard-write"></iframe>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>License Manager</title>
   <script>
-    // your Apps Script web-app link (Deploy > Manage deployments > Web app URL)
-    const APP_URL = "https://script.google.com/macros/s/AKfycbwbVSOc5U38Q2s9HaC9JPtSk_IjXgl-gi-yV93bEHyl3pLI_bbHy4CfguGUFr-xdZ-I-g/exec";
-    // pass ?invite=... (and any other parameters) from lib.sctools.site into the app
-    document.getElementById("app").src = APP_URL + window.location.search;
-  </script></body></html>
+    // Apps Script web app URL (Deploy > Manage deployments)
+    location.replace("https://script.google.com/macros/s/AKfycbwbVSOc5U38Q2s9HaC9JPtSk_IjXgl-gi-yV93bEHyl3pLI_bbHy4CfguGUFr-xdZ-I-g/exec");
+  </script>
+</head>
+<body>
+  <p style="font:16px sans-serif;padding:24px">Opening the License Portal…
+    <a href="https://script.google.com/macros/s/AKfycbwbVSOc5U38Q2s9HaC9JPtSk_IjXgl-gi-yV93bEHyl3pLI_bbHy4CfguGUFr-xdZ-I-g/exec">Open it here</a>
+  </p>
+</body>
+</html>
